@@ -68,6 +68,14 @@
                  :file "stwyde-nebula"
                  :prize true}
 
+ ;; prizes on behalf of nin419
+ :bemi-rj {:description "RJ (nin)"
+           :side :corp
+           :group "nin"
+           :name "RJ, nin"
+           :file "bemi-rj"
+           :prize true}
+
  ;; prizes on behalf of Abraham (ManintheMoon)
  :mitm-bladderwort-top-8 {:description "Bladderwort (top 8) - Online Showdown"
                           :side :corp
