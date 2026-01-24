@@ -81,6 +81,18 @@
                             :group "Online Showdown 2025"
                             :name "Bladderwort, Martin J Heade"
                             :file "mitm-bladderwort"}
+ :mitm-semak-samun {:description "Semak Samun - Online Showdown 2016"
+                    :side :corp
+                    :prize true
+                    :group "Online Showdown 2026"
+                    :name "Semak Samun (Showdown 2026)"
+                    :file "mitm-semak-samun"}
+ :mitm-semak-samun-top-16 {:description "Semak Samun - Online Showdown 2016, Top 16"
+                           :side :corp
+                           :prize true
+                           :group "Online Showdown 2026"
+                           :name "Semak Samun (Showdown 2026, top 16)"
+                           :file "mitm-semak-samun-top-16"}
  :mitm-smc-top-8 {:description "SMC (top 8) - Online Showdown"
                   :side :runner
                   :prize true
@@ -92,4 +104,16 @@
                     :prize true
                     :group "Online Showdown 2025"
                     :name "SMC, John La Farge"
-                    :file "mitm-smc"}}
+                    :file "mitm-smc"}
+ :mitm-rising-tide {:description "Rising Tide - Online Showdown 2026"
+                    :side :runner
+                    :prize true
+                    :group "Online Showdown 2026"
+                    :name "Rising Tide (Showdown 2026)"
+                    :file "mitm-rising-tide"}
+ :mitm-rising-tide-top-16 {:description "Rising Tide - Online Showdown 2026, Top 16"
+                           :side :runner
+                           :prize true
+                           :group "Online Showdown 2026"
+                           :name "Rising Tide (Showdown 2026, top 16)"
+                           :file "mitm-rising-tide-top-16"}
