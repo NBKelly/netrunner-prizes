@@ -1,127 +1,196 @@
-{;; expected schema:
- ;;  :description - a description of the prize (so the TO can identify them later)
- ;;  :side        - which side this is for. :corp, :runner, or :both
- ;;                   ensure the card is in the correct folder after setting this.
- ;;  :prize       - true | nil - this is a prize for a tournament, and needs to be assigned by TO?
- ;;  :name        - the name of this card back. This will be visible to players and TO's, and should
- ;;                   be recognizable even if other prizes have the same base card
- ;;                   (ie "Sundew (nbk alt art)" vs "Sundew" (???)
- ;;  :file        - the base filename. Do not include the '.png' extension.
-
- ;; publicly available card backs
-
- ;; prizes for tournaments - these are assigned to individual players through the admin or TO panel
- :nbk-test-prize {:description "You won something! Well done!"
-                  :side :corp
-                  :group "Testing"
-                  :prize true
-                  :name "Sundew (test prize)"
-                  :file "test-prize-nbk"}
-
- ;; Official nsg prizing
- :nsg-byte {:description "Byte! (NSG) - illustrated by Cat Shen"
-            :side :corp
-            :group "NSG OP 2025"
-            :prize true
-            :name "Byte! (NSG, Cat Shen)"
-            :file "nsg-byte"}
-
- ;; art with permission from Elessar Ellie: https://mpp2024.my.canva.site/netrunner-cards
- :elessar-ellie-finality {:description "Finality (as a looming ghoul)"
-                          :side :runner
-                          :group "ElissarEllie"
-                          :prize true
-                          :name "Finality (ElessarEllie)"
-                          :file "elessar-ellie-finality"}
- :elessar-ellie-hantu {:description "Hantu (as a ghostly woman)"
-                       :side :runner
-                       :group "ElissarEllie"
-                       :prize true
-                       :name "Hantu (ElessarEllie)"
-                       :file "elessar-ellie-hantu"}
- :elessar-ellie-lilypad {:description "Lilypad (as a cute watercolor)"
-                         :side :runner
-                         :group "ElissarEllie"
-                         :prize true
-                         :name "Lilypad (ElessarEllie)"
-                         :file "elessar-ellie-lilypad"}
- :elessar-ellie-smc {:description "Self-modifying Code (as a pretty watercolor)"
-                     :side :runner
-                     :group "ElissarEllie"
-                     :prize true
-                     :name "Self-modifying Code (ElessarEllie)"
-                     :file "elessar-ellie-smc"}
-
- ;; prizes on behalf of OF15-15
- :of15-15-the-price {:description "The Price (As a weary, but victorius, centurion)"
-                     :prize true
-                     :name "The Price (Brindlemold)"
-                     :group "Brindlemold"
-                     :file "of15-15-the-price"
-                     :side :runner}
-
- ;; prizes on behalf of stwyde
- :stwyde-nebula {:description "Nebula (all-seeing-eye)"
-                 :side :corp
-                 :group "Stwyde"
-                 :name "Nebula, PiCat"
-                 :file "stwyde-nebula"
-                 :prize true}
-
- ;; prizes on behalf of nin419
- :bemi-rj {:description "RJ (nin)"
-           :side :corp
-           :group "nin"
-           :name "RJ, nin"
-           :file "bemi-rj"
-           :prize true}
-
- ;; prizes on behalf of Abraham (ManintheMoon)
- :mitm-bladderwort-top-8 {:description "Bladderwort (top 8) - Online Showdown"
-                          :side :corp
-                          :prize true
-                          :group "Online Showdown 2025"
-                          :name "Bladderwort (top 8), Martin J Heade"
-                          :file "mitm-bladderwort-top-8"}
- :mitm-bladderwort-no-text {:description "Bladderwort - Online Showdown"
-                            :side :corp
-                            :prize true
-                            :group "Online Showdown 2025"
-                            :name "Bladderwort, Martin J Heade"
-                            :file "mitm-bladderwort"}
- :mitm-semak-samun {:description "Semak Samun - Online Showdown 2016"
-                    :side :corp
-                    :prize true
-                    :group "Online Showdown 2026"
-                    :name "Semak Samun (Showdown 2026)"
-                    :file "mitm-semak-samun"}
- :mitm-semak-samun-top-16 {:description "Semak Samun - Online Showdown 2016, Top 16"
-                           :side :corp
-                           :prize true
-                           :group "Online Showdown 2026"
-                           :name "Semak Samun (Showdown 2026, top 16)"
-                           :file "mitm-semak-samun-top-16"}
- :mitm-smc-top-8 {:description "SMC (top 8) - Online Showdown"
-                  :side :runner
-                  :prize true
-                  :group "Online Showdown 2025"
-                  :name "SMC (top 8), John La Farge"
-                  :file "mitm-smc-top-8"}
- :mitm-smc-no-text {:description "SMC - Online Showdown"
-                    :side :runner
-                    :prize true
-                    :group "Online Showdown 2025"
-                    :name "SMC, John La Farge"
-                    :file "mitm-smc"}
- :mitm-rising-tide {:description "Rising Tide - Online Showdown 2026"
-                    :side :runner
-                    :prize true
-                    :group "Online Showdown 2026"
-                    :name "Rising Tide (Showdown 2026)"
-                    :file "mitm-rising-tide"}
- :mitm-rising-tide-top-16 {:description "Rising Tide - Online Showdown 2026, Top 16"
-                           :side :runner
-                           :prize true
-                           :group "Online Showdown 2026"
-                           :name "Rising Tide (Showdown 2026, top 16)"
-                           :file "mitm-rising-tide-top-16"}}
+{:ee-scorpion
+ {:description "A Scorpion in Watercolor by ElessarEllie",
+  :name "Topan/Scorpion (ElessarEllie)",
+  :prize true,
+  :file "ee-scorpion",
+  :side :runner,
+  :group "ElissarEllie"},
+ :mitm-bladderwort-top-8
+ {:description "Bladderwort (top 8) - Online Showdown",
+  :side :corp,
+  :prize true,
+  :group "Online Showdown 2025",
+  :name "Bladderwort (top 8), Martin J Heade",
+  :file "mitm-bladderwort-top-8"},
+ :nsg-byte
+ {:description "Byte! (NSG) - illustrated by Cat Shen",
+  :side :corp,
+  :group "NSG OP 2025",
+  :prize true,
+  :name "Byte! (NSG, Cat Shen)",
+  :file "nsg-byte"},
+ :ee-chromatophores
+ {:description "Chromatophores as a watercolor octopus",
+  :name "Chromatophores (ElissarEllie)",
+  :prize true,
+  :file "ee-chromatophores",
+  :side :runner,
+  :group "ElissarEllie"},
+ :stwyde-nebula
+ {:description "Nebula (all-seeing-eye)",
+  :side :corp,
+  :group "Stwyde",
+  :name "Nebula, PiCat",
+  :file "stwyde-nebula",
+  :prize true},
+ :ee-fish-pink
+ {:description "A (virtual) watercolor goldfish, by ElessarEllie",
+  :name "VirtualFish (ElessarEllie)",
+  :prize true,
+  :file "ee-fish-pink",
+  :side :runner,
+  :group "ElissarEllie"},
+ :elessar-ellie-lilypad
+ {:description "Lilypad (as a cute watercolor)",
+  :side :runner,
+  :group "ElissarEllie",
+  :prize true,
+  :name "Lilypad (ElessarEllie)",
+  :file "elessar-ellie-lilypad"},
+ :ee-fish-gold
+ {:description "A watercolor goldfish (hoshiko), by ElessarEllie",
+  :name "Goldfish (ElessarEllie)",
+  :prize true,
+  :file "ee-fish-gold",
+  :side :runner,
+  :group "ElissarEllie"},
+ :ee-dragon
+ {:description "A watercolor zodiac dragon",
+  :name "Dragon (ElessarEllie)",
+  :prize true,
+  :file "ee-dragon",
+  :side :corp,
+  :group "ElissarEllie"},
+ :elessar-ellie-smc
+ {:description "Self-modifying Code (as a pretty watercolor)",
+  :side :runner,
+  :group "ElissarEllie",
+  :prize true,
+  :name "Self-modifying Code (ElessarEllie)",
+  :file "elessar-ellie-smc"},
+ :ee-fuji
+ {:description "Fuji Asset Retrieval in watercolor by ElessarEllie",
+  :name "Fuji Asset Retrieval (ElessarEllie)",
+  :prize true,
+  :file "ee-fuji",
+  :side :corp,
+  :group "ElissarEllie"},
+ :mitm-rising-tide
+ {:description "Rising Tide - Online Showdown 2026",
+  :side :runner,
+  :prize true,
+  :group "Online Showdown 2026",
+  :name "Rising Tide (Showdown 2026)",
+  :file "mitm-rising-tide"},
+ :bemi-rj
+ {:description "RJ (nin)",
+  :side :corp,
+  :group "nin",
+  :name "RJ, nin",
+  :file "bemi-rj",
+  :prize true},
+ :mitm-semak-samun-top-16
+ {:description "Semak Samun - Online Showdown 2016, Top 16",
+  :side :corp,
+  :prize true,
+  :group "Online Showdown 2026",
+  :name "Semak Samun (Showdown 2026, top 16)",
+  :file "mitm-semak-samun-top-16"},
+ :mitm-bladderwort-no-text
+ {:description "Bladderwort - Online Showdown",
+  :side :corp,
+  :prize true,
+  :group "Online Showdown 2025",
+  :name "Bladderwort, Martin J Heade",
+  :file "mitm-bladderwort"},
+ :mitm-semak-samun
+ {:description "Semak Samun - Online Showdown 2016",
+  :side :corp,
+  :prize true,
+  :group "Online Showdown 2026",
+  :name "Semak Samun (Showdown 2026)",
+  :file "mitm-semak-samun"},
+ :ee-goat
+ {:description "A watercolor goat, by ElessarEllie",
+  :name "Goat (ElessarEllie)",
+  :prize true,
+  :file "ee-goat",
+  :side :corp,
+  :group "ElissarEllie"},
+ :elessar-ellie-finality
+ {:description "Finality (as a looming ghoul)",
+  :side :runner,
+  :group "ElissarEllie",
+  :prize true,
+  :name "Finality (ElessarEllie)",
+  :file "elessar-ellie-finality"},
+ :nbk-test-prize
+ {:description "You won something! Well done!",
+  :side :corp,
+  :group "Testing",
+  :prize true,
+  :name "Sundew (test prize)",
+  :file "test-prize-nbk"},
+ :mitm-smc-no-text
+ {:description "SMC - Online Showdown",
+  :side :runner,
+  :prize true,
+  :group "Online Showdown 2025",
+  :name "SMC, John La Farge",
+  :file "mitm-smc"},
+ :of15-15-the-price
+ {:description "The Price (As a weary, but victorius, centurion)",
+  :prize true,
+  :name "The Price (Brindlemold)",
+  :group "Brindlemold",
+  :file "of15-15-the-price",
+  :side :runner},
+ :ee-rat
+ {:description "A rat in watercolor by ElessarEllie",
+  :name "Rat (ElessarEllie)",
+  :prize true,
+  :file "ee-rat",
+  :side :corp,
+  :group "ElissarEllie"},
+ :mitm-rising-tide-top-16
+ {:description "Rising Tide - Online Showdown 2026, Top 16",
+  :side :runner,
+  :prize true,
+  :group "Online Showdown 2026",
+  :name "Rising Tide (Showdown 2026, top 16)",
+  :file "mitm-rising-tide-top-16"},
+ :ee-jelly
+ {:description "A Jellyfish in Watercolor by ElessarEllie (Lat)",
+  :name "JellyFish (ElessarEllie)",
+  :prize true,
+  :file "ee-jelly",
+  :side :runner,
+  :group "ElissarEllie"},
+ :elessar-ellie-hantu
+ {:description "Hantu (as a ghostly woman)",
+  :side :runner,
+  :group "ElissarEllie",
+  :prize true,
+  :name "Hantu (ElessarEllie)",
+  :file "elessar-ellie-hantu"},
+ :mitm-smc-top-8
+ {:description "SMC (top 8) - Online Showdown",
+  :side :runner,
+  :prize true,
+  :group "Online Showdown 2025",
+  :name "SMC (top 8), John La Farge",
+  :file "mitm-smc-top-8"},
+ :ee-djupstad
+ {:description "Djupstad Grid in watercolor",
+  :name "Djupstad Grid (ElessarEllie)",
+  :prize true,
+  :file "ee-djupstad",
+  :side :corp,
+  :group "ElissarEllie"},
+ :ee-snake
+ {:description "A Snake in Watercolor by ElessarEllie",
+  :name "Snake (ElessarEllie)",
+  :prize true,
+  :file "ee-snake",
+  :side :corp,
+  :group "ElissarEllie"}}
