@@ -124,6 +124,13 @@
   :prize true,
   :name "Finality (ElessarEllie)",
   :file "elessar-ellie-finality"},
+ :op-overclock
+ {:description "Overclock given as a prize during the 2026 AMT season",
+  :name "Overclock (AMT, 2026)",
+  :prize true,
+  :file "op-overclock",
+  :side :runner,
+  :group "NSG OP 2026"},
  :nbk-test-prize
  {:description "You won something! Well done!",
   :side :corp,
