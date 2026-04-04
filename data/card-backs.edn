@@ -5,6 +5,13 @@
   :file "ee-scorpion",
   :side :runner,
   :group "ElissarEllie"},
+ :ea_hoshiko
+ {:description "Hoshiko Shiro, art donated by EscapeAlternative281",
+  :name "Hoshiko Shiro (EscapeAlternative)",
+  :prize true,
+  :file "ea_hoshiko",
+  :side :runner,
+  :group "EscapeAlternative281"},
  :mitm-bladderwort-top-8
  {:description "Bladderwort (top 8) - Online Showdown",
   :side :corp,
@@ -82,6 +89,13 @@
   :group "Online Showdown 2026",
   :name "Rising Tide (Showdown 2026)",
   :file "mitm-rising-tide"},
+ :ea_au-co
+ {:description "Au Co, art donated by EscapeAlternative281",
+  :name "Au Co (EscapeAlternative)",
+  :prize true,
+  :file "ea_au-co",
+  :side :corp,
+  :group "EscapeAlternative281"},
  :bemi-rj
  {:description "RJ (nin)",
   :side :corp,
@@ -173,6 +187,13 @@
   :file "ee-jelly",
   :side :runner,
   :group "ElissarEllie"},
+ :ea_sable
+ {:description "Sable, art donated by EscapeAlternative281",
+  :name "Sable (EscapeAlternative)",
+  :prize true,
+  :file "ea_sable",
+  :side :runner,
+  :group "EscapeAlternative281"},
  :elessar-ellie-hantu
  {:description "Hantu (as a ghostly woman)",
   :side :runner,
@@ -194,6 +215,14 @@
   :file "ee-djupstad",
   :side :corp,
   :group "ElissarEllie"},
+ :ea_epiphany
+ {:description
+  "Epiphany Analytica, art donated by EscapeAlternative281",
+  :name "Epiphany Analytica (EscapeAlternative)",
+  :prize true,
+  :file "ea_epiphany",
+  :side :corp,
+  :group "EscapeAlternative281"},
  :ee-snake
  {:description "A Snake in Watercolor by ElessarEllie",
   :name "Snake (ElessarEllie)",
